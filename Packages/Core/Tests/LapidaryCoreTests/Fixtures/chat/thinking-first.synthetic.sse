@@ -1,0 +1,10 @@
+data: {"id":"c2","choices":[{"index":0,"delta":{"content":"<think>The user wants"},"finish_reason":null}]}
+
+data: {"id":"c2","choices":[{"index":0,"delta":{"content":" a rewrite.</think>"},"finish_reason":null}]}
+
+data: {"id":"c2","choices":[{"index":0,"delta":{"content":"\n\nRewritten."},"finish_reason":null}]}
+
+data: {"id":"c2","choices":[{"index":0,"delta":{},"finish_reason":"stop"}]}
+
+data: [DONE]
+

@@ -1,0 +1,6 @@
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":1,"item_id":"msg_7","output_index":0,"content_index":0,"delta":"Partial","logprobs":[]}
+
+event: response.failed
+data: {"type":"response.failed","sequence_number":2,"response":{"id":"resp_7","status":"failed","error":{"code":"rate_limit_exceeded","message":"Slow down."}}}
+

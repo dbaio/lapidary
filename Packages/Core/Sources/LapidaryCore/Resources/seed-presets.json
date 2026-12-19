@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "lapidary.preset",
+  "presets": [
+    {
+      "id": "5EED0000-0000-4000-8000-000000000001",
+      "name": "Fix grammar",
+      "instruction": "Correct spelling errors and grammatical mistakes. This is a minimal edit: fix only errors and do not rephrase, reorder or restyle anything. If the text is already correct, return it unchanged.",
+      "outputLanguage": "followRun",
+      "examples": [],
+      "showsDiff": true,
+      "runsByDefault": true,
+      "seed": { "id": "fix-grammar", "version": 1, "installedHash": "" },
+      "modifiedAt": "2026-11-07T00:00:00Z"
+    },
+    {
+      "id": "5EED0000-0000-4000-8000-000000000002",
+      "name": "Simplify",
+      "instruction": "Simplify the text to make it easier to understand, using simpler words and shorter sentences.",
+      "outputLanguage": "followRun",
+      "examples": [],
+      "showsDiff": false,
+      "runsByDefault": true,
+      "seed": { "id": "simplify", "version": 1, "installedHash": "" },
+      "modifiedAt": "2026-11-07T00:00:00Z"
+    },
+    {
+      "id": "5EED0000-0000-4000-8000-000000000003",
+      "name": "Simplify for IRC",
+      "instruction": "Simplify the text for IRC chat. Respond entirely in lowercase. Avoid full stops and dashes. When you use ellipses, write them immediately after the previous word with no preceding space, then add a space after (like this... example). Keep the tone casual; colloquial is okay sometimes.",
+      "outputLanguage": "followRun",
+      "examples": [],
+      "showsDiff": false,
+      "runsByDefault": true,
+      "seed": { "id": "simplify-irc", "version": 1, "installedHash": "" },
+      "modifiedAt": "2026-11-07T00:00:00Z"
+    },
+    {
+      "id": "5EED0000-0000-4000-8000-000000000004",
+      "name": "Improve writing",
+      "instruction": "Enhance the text to improve its clarity, flow and overall quality.",
+      "outputLanguage": "followRun",
+      "examples": [],
+      "showsDiff": false,
+      "runsByDefault": true,
+      "seed": { "id": "improve-writing", "version": 1, "installedHash": "" },
+      "modifiedAt": "2026-11-07T00:00:00Z"
+    },
+    {
+      "id": "5EED0000-0000-4000-8000-000000000005",
+      "name": "Make professional",
+      "instruction": "Rewrite the text to make it more formal and suitable for a professional context.",
+      "outputLanguage": "followRun",
+      "examples": [],
+      "showsDiff": false,
+      "runsByDefault": true,
+      "seed": { "id": "make-professional", "version": 1, "installedHash": "" },
+      "modifiedAt": "2026-11-07T00:00:00Z"
+    }
+  ]
+}

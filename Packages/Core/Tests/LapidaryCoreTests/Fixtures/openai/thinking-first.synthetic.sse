@@ -1,0 +1,15 @@
+event: response.created
+data: {"type":"response.created","sequence_number":0,"response":{"id":"resp_2","status":"in_progress"}}
+
+event: response.output_item.added
+data: {"type":"response.output_item.added","sequence_number":1,"output_index":0,"item":{"id":"rs_1","type":"reasoning","summary":[]}}
+
+event: response.reasoning_summary_text.delta
+data: {"type":"response.reasoning_summary_text.delta","sequence_number":2,"item_id":"rs_1","output_index":0,"summary_index":0,"delta":"Thinking about it."}
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":3,"item_id":"msg_2","output_index":1,"content_index":0,"delta":"Rewritten.","logprobs":[]}
+
+event: response.completed
+data: {"type":"response.completed","sequence_number":4,"response":{"id":"resp_2","status":"completed","usage":{"input_tokens":30,"output_tokens":40,"output_tokens_details":{"reasoning_tokens":32},"total_tokens":70}}}
+

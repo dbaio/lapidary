@@ -1,0 +1,6 @@
+event: interaction.completed
+data: {"interaction":{"id":"v1_6","status":"failed","errors":[{"code":"internal","message":"Something broke."}]},"event_type":"interaction.completed"}
+
+event: done
+data: [DONE]
+

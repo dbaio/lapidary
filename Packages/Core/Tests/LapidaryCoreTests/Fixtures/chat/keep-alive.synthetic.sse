@@ -1,0 +1,10 @@
+: keep-alive
+
+data: {"id":"k1","choices":[{"index":0,"delta":{"content":"Alive"},"finish_reason":null}],"usage":null}
+
+: keep-alive
+
+data: {"id":"k1","choices":[{"index":0,"delta":{},"finish_reason":"stop"}]}
+
+data: [DONE]
+

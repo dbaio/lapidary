@@ -1,0 +1,24 @@
+// Shared by Debug and Release. Machine-specific values go in Local.xcconfig, which is gitignored.
+PRODUCT_NAME = Lapidary
+PRODUCT_BUNDLE_IDENTIFIER = io.github.dbaio.lapidary
+MARKETING_VERSION = 0.2.0
+CURRENT_PROJECT_VERSION = 1
+
+SDKROOT = macosx
+MACOSX_DEPLOYMENT_TARGET = 26.0
+ARCHS = arm64
+
+INFOPLIST_FILE = Config/Info.plist
+GENERATE_INFOPLIST_FILE = NO
+LD_RUNPATH_SEARCH_PATHS = @executable_path/../Frameworks
+COMBINE_HIDPI_IMAGES = YES
+
+SWIFT_VERSION = 6.0
+SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor
+
+// The app is signed by `make install` with the local identity, not by Xcode.
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+ENABLE_HARDENED_RUNTIME = NO
+
+#include? "Local.xcconfig"

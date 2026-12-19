@@ -1,0 +1,8 @@
+data: {"id":"c3","choices":[{"index":0,"delta":{"refusal":"I can't "},"finish_reason":null}]}
+
+data: {"id":"c3","choices":[{"index":0,"delta":{"refusal":"help with that."},"finish_reason":null}]}
+
+data: {"id":"c3","choices":[{"index":0,"delta":{},"finish_reason":"stop"}]}
+
+data: [DONE]
+

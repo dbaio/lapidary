@@ -1,0 +1,14 @@
+: keep-alive
+
+data: {"id":"d1","choices":[{"index":0,"delta":{"role":"assistant","content":null,"reasoning_content":"Let me think."},"finish_reason":null}]}
+
+: keep-alive
+
+data: {"id":"d1","choices":[{"index":0,"delta":{"content":null,"reasoning_content":" More thought."},"finish_reason":null}]}
+
+data: {"id":"d1","choices":[{"index":0,"delta":{"content":"Rewritten.","reasoning_content":null},"finish_reason":null}]}
+
+data: {"id":"d1","choices":[{"index":0,"delta":{"content":""},"finish_reason":"stop"}],"usage":{"prompt_tokens":30,"completion_tokens":40,"total_tokens":70}}
+
+data: [DONE]
+

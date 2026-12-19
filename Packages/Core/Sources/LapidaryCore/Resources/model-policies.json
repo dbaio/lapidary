@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    { "wire": "anthropicMessages", "model": "*", "tokenLimitKey": "max_tokens", "maxOutputTokensCap": 64000, "bodyPatch": {} },
+    { "wire": "anthropicMessages", "model": "claude-haiku-5-5*", "maxOutputTokensCap": 128000, "bodyPatch": { "thinking": { "type": "disabled" }, "output_config": { "effort": "low" } } },
+    { "wire": "anthropicMessages", "model": "claude-sonnet-5-5*", "maxOutputTokensCap": 128000, "bodyPatch": { "thinking": { "type": "between_tools" }, "output_config": { "effort": "low" }, "fallbacks": "default" }, "headers": { "anthropic-beta": "server-side-fallback-2026-07-01" } },
+    { "wire": "anthropicMessages", "model": "claude-opus-5-5*", "maxOutputTokensCap": 128000, "bodyPatch": { "output_config": { "effort": "low" }, "fallbacks": "default" }, "headers": { "anthropic-beta": "server-side-fallback-2026-07-01" } },
+    { "wire": "anthropicMessages", "model": "claude-fable-5-1*", "maxOutputTokensCap": 128000, "bodyPatch": { "output_config": { "effort": "low" }, "fallbacks": "default" }, "headers": { "anthropic-beta": "server-side-fallback-2026-07-01" } },
+    { "wire": "anthropicMessages", "model": "claude-haiku-4-5*", "bodyPatch": {} },
+
+    { "wire": "openAIResponses", "model": "*", "tokenLimitKey": "max_output_tokens", "maxOutputTokensCap": 64000, "bodyPatch": {} },
+    { "wire": "openAIResponses", "model": "gpt-6-*", "bodyPatch": { "reasoning": { "effort": "none" } } },
+
+    { "wire": "geminiInteractions", "model": "*", "tokenLimitKey": "max_output_tokens", "maxOutputTokensCap": 65536, "bodyPatch": { "generation_config": { "thinking_level": "minimal" } } },
+    { "wire": "geminiInteractions", "model": "gemini-4-argon*", "bodyPatch": { "generation_config": { "thinking_level": "low" } } },
+    { "wire": "geminiInteractions", "model": "gemini-3.8-flash*", "bodyPatch": { "generation_config": { "thinking_level": "low" } } },
+    { "wire": "geminiInteractions", "model": "gemini-3.1-pro*", "bodyPatch": { "generation_config": { "thinking_level": "low" } } },
+    { "wire": "geminiInteractions", "model": "gemini-3-pro*", "bodyPatch": { "generation_config": { "thinking_level": "low" } } },
+    { "wire": "geminiInteractions", "model": "gemini-2.5-*", "bodyPatch": { "generation_config": { "thinking_level": "low" } } },
+
+    { "wire": "chatCompletions", "model": "*", "tokenLimitKey": "max_tokens", "maxOutputTokensCap": 8192, "bodyPatch": {} },
+    { "wire": "chatCompletions", "model": "gpt-*", "tokenLimitKey": "max_completion_tokens" },
+    { "wire": "chatCompletions", "model": "grok-*", "tokenLimitKey": "max_completion_tokens" },
+    { "wire": "chatCompletions", "provider": "deepseek", "model": "*", "bodyPatch": { "thinking": { "type": "disabled" } } },
+    { "wire": "chatCompletions", "provider": "mistral", "model": "*", "bodyPatch": { "reasoning_effort": "none" } },
+    { "wire": "chatCompletions", "provider": "ollama", "model": "*", "bodyPatch": { "reasoning_effort": "none" } },
+    { "wire": "chatCompletions", "provider": "groq", "model": "openai/gpt-oss-*", "bodyPatch": { "include_reasoning": false } }
+  ]
+}

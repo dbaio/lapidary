@@ -1,0 +1,19 @@
+: keep-alive
+
+event: step.start
+data: {"index":0,"step":{"type":"model_output"},"event_type":"step.start"}
+
+: keep-alive
+
+event: step.delta
+data: {"index":0,"delta":{"text":"Alive","type":"text"},"event_type":"step.delta"}
+
+event: some.future_event
+data: {"event_type":"some.future_event","anything":true}
+
+event: interaction.completed
+data: {"interaction":{"id":"v1_7","status":"completed","usage":{"total_tokens":15,"total_input_tokens":12,"total_output_tokens":3}},"event_type":"interaction.completed"}
+
+event: done
+data: [DONE]
+

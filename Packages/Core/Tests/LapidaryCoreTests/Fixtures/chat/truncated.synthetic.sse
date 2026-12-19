@@ -1,0 +1,6 @@
+data: {"id":"c5","choices":[{"index":0,"delta":{"content":"Cut off mid"},"finish_reason":null}]}
+
+data: {"id":"c5","choices":[{"index":0,"delta":{},"finish_reason":"length"}]}
+
+data: [DONE]
+

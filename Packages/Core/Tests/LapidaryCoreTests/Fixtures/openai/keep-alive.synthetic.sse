@@ -1,0 +1,13 @@
+: keep-alive
+
+event: response.output_text.delta
+data: {"type":"response.output_text.delta","sequence_number":1,"item_id":"msg_8","output_index":0,"content_index":0,"delta":"Alive","logprobs":[]}
+
+: keep-alive
+
+event: response.some_future_event
+data: {"type":"response.some_future_event","anything":true}
+
+event: response.completed
+data: {"type":"response.completed","sequence_number":2,"response":{"id":"resp_8","status":"completed","usage":{"input_tokens":12,"output_tokens":3,"total_tokens":15}}}
+

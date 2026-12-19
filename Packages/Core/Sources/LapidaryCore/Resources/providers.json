@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "providers": [
+    {
+      "kind": "anthropic",
+      "wire": "anthropicMessages",
+      "baseURL": "https://api.anthropic.com",
+      "auth": "bearer",
+      "headers": {
+        "anthropic-version": "2026-10-21"
+      },
+      "defaultModel": "claude-haiku-5-5",
+      "models": [
+        {
+          "id": "claude-haiku-5-5",
+          "name": "Claude Haiku 5.5",
+          "note": "Fast and inexpensive. A good fit for everyday rewriting.",
+          "inputPrice": 0.1,
+          "outputPrice": 0.5,
+          "suggested": true
+        },
+        {
+          "id": "claude-sonnet-5-5",
+          "name": "Claude Sonnet 5.5",
+          "note": "For long or delicate texts, at about 20 times the cost of Haiku.",
+          "inputPrice": 2.0,
+          "outputPrice": 10.0
+        },
+        {
+          "id": "claude-opus-5-5",
+          "name": "Claude Opus 5.5",
+          "note": "Very capable and slower. More than most rewrites need.",
+          "inputPrice": 4.0,
+          "outputPrice": 20.0
+        },
+        {
+          "id": "claude-fable-5-1",
+          "name": "Claude Fable 5.1",
+          "note": "The most capable and the most expensive. Rarely worth it for rewriting.",
+          "inputPrice": 10.0,
+          "outputPrice": 50.0
+        }
+      ]
+    },
+    {
+      "kind": "openai",
+      "wire": "openAIResponses",
+      "baseURL": "https://api.openai.com",
+      "auth": "bearer",
+      "defaultModel": "gpt-6-luna",
+      "models": [
+        {
+          "id": "gpt-6-luna",
+          "name": "GPT-6 Luna",
+          "note": "Fast and inexpensive.",
+          "inputPrice": 0.1,
+          "outputPrice": 0.5,
+          "suggested": true
+        }
+      ]
+    },
+    {
+      "kind": "gemini",
+      "wire": "geminiInteractions",
+      "baseURL": "https://generativelanguage.googleapis.com",
+      "auth": "googApiKey",
+      "defaultModel": "gemini-3.5-flash-lite",
+      "models": [
+        {
+          "id": "gemini-3.5-flash-lite",
+          "name": "Gemini 3.5 Flash-Lite",
+          "note": "Fast and inexpensive. The free tier may use your text to improve Google products.",
+          "inputPrice": 0.3,
+          "outputPrice": 2.5,
+          "suggested": true
+        }
+      ]
+    },
+    {
+      "kind": "xai",
+      "wire": "openAIResponses",
+      "baseURL": "https://api.x.ai",
+      "auth": "bearer",
+      "defaultModel": "grok-4.20-0309-non-reasoning",
+      "models": [
+        {
+          "id": "grok-4.20-0309-non-reasoning",
+          "name": "Grok 4.20 (non-reasoning)",
+          "note": "No reasoning step, so it answers quickly.",
+          "inputPrice": 1.25,
+          "outputPrice": 2.5,
+          "suggested": true
+        }
+      ]
+    },
+    {
+      "kind": "groq",
+      "wire": "chatCompletions",
+      "baseURL": "https://api.groq.com/openai/v1",
+      "auth": "bearer",
+      "defaultModel": "openai/gpt-oss-20b",
+      "models": [
+        {
+          "id": "openai/gpt-oss-20b",
+          "name": "GPT-OSS 20B",
+          "note": "Very fast. Free-tier limits are tight for several rewrites at once.",
+          "inputPrice": 0.075,
+          "outputPrice": 0.3,
+          "suggested": true
+        }
+      ]
+    },
+    {
+      "kind": "mistral",
+      "wire": "chatCompletions",
+      "baseURL": "https://api.mistral.ai/v1",
+      "auth": "bearer",
+      "defaultModel": "mistral-small-2603",
+      "models": [
+        {
+          "id": "mistral-small-2603",
+          "name": "Mistral Small",
+          "note": "Fast and inexpensive.",
+          "inputPrice": 0.15,
+          "outputPrice": 0.6,
+          "suggested": true
+        }
+      ]
+    },
+    {
+      "kind": "deepseek",
+      "wire": "chatCompletions",
+      "baseURL": "https://api.deepseek.com",
+      "auth": "bearer",
+      "defaultModel": "deepseek-flash",
+      "models": [
+        {
+          "id": "deepseek-flash",
+          "name": "DeepSeek Flash",
+          "note": "Inexpensive off-peak, and about double at peak hours.",
+          "inputPrice": 0.15,
+          "outputPrice": 0.6,
+          "suggested": true
+        }
+      ]
+    },
+    {
+      "kind": "openrouter",
+      "wire": "chatCompletions",
+      "baseURL": "https://openrouter.ai/api/v1",
+      "auth": "bearer"
+    },
+    {
+      "kind": "ollama",
+      "wire": "chatCompletions",
+      "baseURL": "http://localhost:11434/v1",
+      "auth": "none",
+      "maxConcurrent": 1
+    },
+    {
+      "kind": "custom",
+      "wire": "chatCompletions",
+      "baseURL": "http://localhost:1234/v1",
+      "auth": "none"
+    }
+  ],
+  "pricesCheckedOn": "2026-11-07"
+}

@@ -1,0 +1,15 @@
+event: step.start
+data: {"index":0,"step":{"type":"model_output"},"event_type":"step.start"}
+
+event: step.delta
+data: {"index":0,"delta":{"text":"Cut off mid","type":"text"},"event_type":"step.delta"}
+
+event: step.stop
+data: {"index":0,"event_type":"step.stop"}
+
+event: interaction.completed
+data: {"interaction":{"id":"v1_4","status":"incomplete","usage":{"total_tokens":1036,"total_input_tokens":12,"total_output_tokens":1024,"total_thought_tokens":0}},"event_type":"interaction.completed"}
+
+event: done
+data: [DONE]
+

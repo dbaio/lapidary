@@ -1,0 +1,2 @@
+// Copy to Local.xcconfig to keep the Accessibility grant while running from Xcode.
+// CODE_SIGN_IDENTITY = Lapidary Local Signing

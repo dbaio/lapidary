@@ -1,0 +1,234 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000000000000000000001 /* LapidaryCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0000000000000000000031 /* LapidaryCore */; };
+		1A0000000000000000000002 /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0000000000000000000032 /* KeyboardShortcuts */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A0000000000000000000010 /* Lapidary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lapidary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000000000000000000011 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		1A0000000000000000000012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1A0000000000000000000013 /* Lapidary */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Lapidary; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000001 /* LapidaryCore in Frameworks */,
+				1A0000000000000000000002 /* KeyboardShortcuts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000021 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000013 /* Lapidary */,
+				1A0000000000000000000022 /* Config */,
+				1A0000000000000000000023 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000022 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000011 /* Base.xcconfig */,
+				1A0000000000000000000012 /* Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000023 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000010 /* Lapidary.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000024 /* Lapidary */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000000000000000000041 /* Build configuration list for PBXNativeTarget "Lapidary" */;
+			buildPhases = (
+				1A0000000000000000000026 /* Sources */,
+				1A0000000000000000000020 /* Frameworks */,
+				1A0000000000000000000027 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1A0000000000000000000013 /* Lapidary */,
+			);
+			name = Lapidary;
+			packageProductDependencies = (
+				1A0000000000000000000031 /* LapidaryCore */,
+				1A0000000000000000000032 /* KeyboardShortcuts */,
+			);
+			productName = Lapidary;
+			productReference = 1A0000000000000000000010 /* Lapidary.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000025 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 1A0000000000000000000040 /* Build configuration list for PBXProject "Lapidary" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"pt-BR",
+			);
+			mainGroup = 1A0000000000000000000021;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1A0000000000000000000033 /* XCLocalSwiftPackageReference "Packages/Core" */,
+				1A0000000000000000000034 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1A0000000000000000000023 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000024 /* Lapidary */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000000000000000000027 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000026 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A0000000000000000000050 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A0000000000000000000011 /* Base.xcconfig */;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A0000000000000000000051 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A0000000000000000000011 /* Base.xcconfig */;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		1A0000000000000000000052 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.dbaio.lapidary.debug;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000053 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A0000000000000000000040 /* Build configuration list for PBXProject "Lapidary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000050 /* Debug */,
+				1A0000000000000000000051 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000000000000000000041 /* Build configuration list for PBXNativeTarget "Lapidary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000052 /* Debug */,
+				1A0000000000000000000053 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1A0000000000000000000033 /* XCLocalSwiftPackageReference "Packages/Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1A0000000000000000000034 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1A0000000000000000000031 /* LapidaryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LapidaryCore;
+		};
+		1A0000000000000000000032 /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1A0000000000000000000034 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1A0000000000000000000025 /* Project object */;
+}
